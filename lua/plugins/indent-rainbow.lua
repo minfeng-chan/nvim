@@ -1,6 +1,7 @@
 return {
   {
     "lukas-reineke/indent-blankline.nvim",
+    main = "ibl",
     opts = function(_, opts)
       local hooks = require("ibl.hooks")
       local highlights = {
